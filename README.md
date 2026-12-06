@@ -38,4 +38,6 @@ L'objectif est de construire une base de données fiable permettant d'analyser l
 
 ## Auteur
 
+fatoumata bah
+
 Projet de Data Analytics – Portfolio personnel.
